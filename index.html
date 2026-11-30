@@ -1786,7 +1786,7 @@
       if (!prodItem) return;
 
       newTitleInput.value = prodItem.fullTitle;
-      newPubDateInput.value = computeHoldbackDateLocal(prodItem.dateIso, prodItem.time, HOLDBACK_HOURS);
+      newPubDateInput.value = prodItem.pubDateLocal || computeHoldbackDateLocal(prodItem.dateIso, prodItem.time, HOLDBACK_HOURS);
       newTagsInput.value = generateSmartTags(prodItem);
       pubDateConfirmed = true;
       updateFormCheckmarks();
