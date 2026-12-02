@@ -5,7 +5,15 @@
     <link>https://www.sport-live.dk/</link>
     <atom:link href="https://sportlivedk.github.io/RSS/rss.xml" rel="self" type="application/rss+xml" xmlns:atom="http://www.w3.org/2005/Atom"/>
     <description>Latest submissions from SportLive</description>
-    <lastBuildDate>Thu, 26 Nov 2026 17:14:00 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 02 Dec 2026 23:21:00 +0000</lastBuildDate>
+    <item>
+      <title>Fodbold: Coppa Italia: Como - Cremonese</title>
+      <link>http://83.151.146.221/HL_VIDEO_EB/Highlight-F3DKC917322005.mp4</link>
+      <pubDate>Wed, 02 Dec 2026 23:00:00 +0000</pubDate>
+      <enclosure url="http://83.151.146.221/HL_THUMBNAIL_EB/Thumb-F3DKC917322005.png" type="image/jpeg" length="0" />
+      <guid>http://83.151.146.221/HL_VIDEO_EB/Highlight-F3DKC917322005.mp4</guid>
+      <category>fodbold, coppa italia, como, cremonese</category>
+    </item>
     <item>
       <title>Basketball: Basketligaen: Værløse Blue Hawks - BC Copenhagen</title>
       <link>http://89.188.72.190/sportlive/Highlights-F3DKC915404009.mp4</link>
