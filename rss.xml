@@ -5,7 +5,15 @@
     <link>https://www.sport-live.dk/</link>
     <atom:link href="https://sportlivedk.github.io/RSS/rss.xml" rel="self" type="application/rss+xml" xmlns:atom="http://www.w3.org/2005/Atom"/>
     <description>Latest submissions from SportLive</description>
-    <lastBuildDate>Wed, 02 Dec 2026 23:21:00 +0000</lastBuildDate>
+    <lastBuildDate>Thu, 03 Dec 2026 23:07:00 +0000</lastBuildDate>
+    <item>
+      <title>Fodbold: Coppa Italia: Juventus - Sassuolo</title>
+      <link>http://83.151.146.221/HL_VIDEO_EB/Highlights-F3DKC917322006.mp4</link>
+      <pubDate>Thu, 03 Dec 2026 23:00:00 +0000</pubDate>
+      <enclosure url="http://83.151.146.221/HL_THUMBNAIL_EB/Thumb-F3DKC917322006.png" type="image/jpeg" length="0" />
+      <guid>http://83.151.146.221/HL_VIDEO_EB/Highlights-F3DKC917322006.mp4</guid>
+      <category>fodbold, coppa italia, juventus, sassuolo</category>
+    </item>
     <item>
       <title>Fodbold: Coppa Italia: Como - Cremonese</title>
       <link>http://83.151.146.221/HL_VIDEO_EB/Highlight-F3DKC917322005.mp4</link>
