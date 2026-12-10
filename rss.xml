@@ -5,7 +5,15 @@
     <link>https://www.sport-live.dk/</link>
     <atom:link href="https://sportlivedk.github.io/RSS/rss.xml" rel="self" type="application/rss+xml" xmlns:atom="http://www.w3.org/2005/Atom"/>
     <description>Latest submissions from SportLive</description>
-    <lastBuildDate>Wed, 09 Dec 2026 20:37:00 +0000</lastBuildDate>
+    <lastBuildDate>Thu, 10 Dec 2026 21:31:00 +0000</lastBuildDate>
+    <item>
+      <title>Basketligaen-Team FOG Næstved-Horsens IC</title>
+      <link>http://83.151.146.221/HL_VIDEO_EB/Highlights-F3DKC915404010</link>
+      <pubDate>Thu, 10 Dec 2026 21:55:00 +0000</pubDate>
+      <enclosure url="http://83.151.146.221/HL_THUMBNAIL_EB/Thumb-F3DKC915404010" type="image/jpeg" length="0" />
+      <guid>http://83.151.146.221/HL_VIDEO_EB/Highlights-F3DKC915404010</guid>
+      <category>Basketligaen, Team FOG Næstved-Horsens IC</category>
+    </item>
     <item>
       <title>Futsal VM-kvalifikation: Danmark - Portugal</title>
       <link>http://83.151.146.221/HL_VIDEO_EB/Highlight-F3DKC916153009</link>
