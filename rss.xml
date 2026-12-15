@@ -5,7 +5,15 @@
     <link>https://www.sport-live.dk/</link>
     <atom:link href="https://sportlivedk.github.io/RSS/rss.xml" rel="self" type="application/rss+xml" xmlns:atom="http://www.w3.org/2005/Atom"/>
     <description>Latest submissions from SportLive</description>
-    <lastBuildDate>Sat, 12 Dec 2026 19:16:00 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 15 Dec 2026 23:34:00 +0000</lastBuildDate>
+    <item>
+      <title>Fodbold: Coppa Italia: Bologna - Palermo</title>
+      <link>http://83.151.146.221/HL_VIDEO_EB/Highlights-F3DKC917322007.mp4</link>
+      <pubDate>Tue, 15 Dec 2026 23:00:00 +0000</pubDate>
+      <enclosure url="http://83.151.146.221/HL_THUMBNAIL_EB/Thumb-F3DKC917322007.png" type="image/jpeg" length="0" />
+      <guid>http://83.151.146.221/HL_VIDEO_EB/Highlights-F3DKC917322007.mp4</guid>
+      <category>fodbold, coppa italia, bologna, palermo</category>
+    </item>
     <item>
       <title>Tennis: UTS Gothenburg</title>
       <link>http://83.151.146.221/HL_VIDEO_EB/Highlights-F3DKC918893003.mp4</link>
