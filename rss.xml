@@ -5,7 +5,7 @@
     <link>https://www.sport-live.dk/</link>
     <atom:link href="https://sportlivedk.github.io/RSS/rss.xml" rel="self" type="application/rss+xml" xmlns:atom="http://www.w3.org/2005/Atom"/>
     <description>Latest submissions from SportLive</description>
-    <lastBuildDate>Thu, 17 Dec 2026 17:37:00 +0000</lastBuildDate>
+    <lastBuildDate>Thu, 17 Dec 2026 17:39:00 +0000</lastBuildDate>
     <item>
       <title>Europe Cup: Bakken Bears - BC Prievidza</title>
       <link>http://83.151.146.221/HL_VIDEO_EB/Highlights-F3DKC915681004.mp4</link>
@@ -13,6 +13,14 @@
       <enclosure url="http://83.151.146.221/HL_THUMBNAIL_EB/Thumb-F3DKC915681004.png" type="image/jpeg" length="0" />
       <guid>http://83.151.146.221/HL_VIDEO_EB/Highlights-F3DKC915681004.mp4</guid>
       <category>Europe Cup, Bakken Bears, BC Prievidza</category>
+    </item>
+    <item>
+      <title>Basketball: Europe Cup: Bakken Bears - BC Prievidza</title>
+      <link>http://83.151.146.221/HL_VIDEO_EB/Highlights-F3DKC915681004.mp4</link>
+      <pubDate>Wed, 16 Dec 2026 19:55:00 +0000</pubDate>
+      <enclosure url="http://83.151.146.221/HL_THUMBNAIL_EB/Thumb-F3DKC915681004.png" type="image/jpeg" length="0" />
+      <guid>http://83.151.146.221/HL_VIDEO_EB/Highlights-F3DKC915681004.mp4</guid>
+      <category>basketball, europe cup, bakken bears, bc prievidza</category>
     </item>
     <item>
       <title>Basketligaen-BC Copenhagen - BMS Herlev</title>
