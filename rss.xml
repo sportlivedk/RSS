@@ -5,7 +5,15 @@
     <link>https://www.sport-live.dk/</link>
     <atom:link href="https://sportlivedk.github.io/RSS/rss.xml" rel="self" type="application/rss+xml" xmlns:atom="http://www.w3.org/2005/Atom"/>
     <description>Latest submissions from SportLive</description>
-    <lastBuildDate>Wed, 23 Dec 2026 00:43:00 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 23 Dec 2026 20:24:00 +0000</lastBuildDate>
+    <item>
+      <title>FIBA Europe Cup: Bakken Bears-Yukatel Denizli</title>
+      <link>http://83.151.146.221/HL_VIDEO_EB/Highlights-F3DKC915681005.mp4</link>
+      <pubDate>Wed, 23 Dec 2026 23:00:00 +0000</pubDate>
+      <enclosure url="http://83.151.146.221/HL_THUMBNAIL_EB/Thumb-F3DKC915681005.png" type="image/jpeg" length="0" />
+      <guid>http://83.151.146.221/HL_VIDEO_EB/Highlights-F3DKC915681005.mp4</guid>
+      <category>FIBA Europe Cup, Bakken Bears, ukatel Denizli</category>
+    </item>
     <item>
       <title>Fodbold: Supercoppa Italiana- Inter Lazio</title>
       <link>http://83.151.146.221/HL_VIDEO_EB/Highlights-F3DKC917177001.mp4</link>
